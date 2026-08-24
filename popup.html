@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leetcode Poki Setup</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="setup-panel">
+    <p class="eyebrow">Leetcode Poki</p>
+    <h1>Connect Gemini</h1>
+    <p class="helper">Save your API key once. Poki uses it from the extension popup only.</p>
+
+    <label for="input">Gemini API key</label>
+    <input class="input-api" type="password" id="input" placeholder="AIza..." autocomplete="off" />
+
+    <button class="Start" type="button">Save and Continue</button>
+    <p id="message" role="alert"></p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leetcode Poki</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <main id="container" aria-labelledby="title">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Leetcode Poki</p>
+        <h1 id="title">Practice Console</h1>
+      </div>
+      <button id="toggleDarkMode" class="text-button" type="button">Light</button>
+    </header>
+
+    <section class="problem-panel" aria-live="polite">
+      <h2 id="problemTitle">Detecting LeetCode problem...</h2>
+      <p id="statusText">Open this popup on a LeetCode problem page.</p>
+      <ul id="statsList" class="stats-list"></ul>
+    </section>
+
+    <div class="mode-tabs" role="group" aria-label="Assistant mode">
+      <button type="button" data-mode="friend" aria-pressed="true">Friend</button>
+      <button type="button" data-mode="interviewer" aria-pressed="false">Interviewer</button>
+      <button type="button" data-mode="report" aria-pressed="false">Report</button>
+    </div>
+
+    <p class="section-label">Quick prompts</p>
+    <div id="quickPrompts" class="quick-prompts"></div>
+
+    <textarea
+      id="customPrompt"
+      rows="5"
+      placeholder="Ask Poki about your current solution..."
+    ></textarea>
+
+    <div class="actions">
+      <button id="askBtn" class="primary-action" type="button">Ask Poki</button>
+      <button id="resetSessionBtn" class="secondary-action" type="button">Reset Session</button>
+      <button id="changeKeyBtn" class="secondary-action" type="button">API Key</button>
+    </div>
+
+    <article id="result" aria-live="polite"></article>
+  </main>
+
+  <script src="marked.min.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
